@@ -1,0 +1,29 @@
+{
+    "model": "XGBoost Regressor",
+    "target": "GPA_Change",
+    "features": [
+        "Weekly_GenAI_Hours",
+        "Tool_Diversity",
+        "Traditional_Study_Hours",
+        "Perceived_AI_Dependency",
+        "Major_Category",
+        "Year_of_Study",
+        "Primary_Use_Case",
+        "Prompt_Engineering_Skill",
+        "Institutional_Policy",
+        "Paid_Subscription"
+    ],
+    "best_params": {
+        "regressor__subsample": 0.7,
+        "regressor__reg_lambda": 3,
+        "regressor__n_estimators": 300,
+        "regressor__min_child_weight": 1,
+        "regressor__max_depth": 4,
+        "regressor__learning_rate": 0.05,
+        "regressor__colsample_bytree": 0.8
+    },
+    "best_cv_rmse": 0.14920619481020406,
+    "sklearn_version": "1.6.1",
+    "xgboost_version": "3.4.1",
+    "random_state": 42
+}
